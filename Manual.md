@@ -51,15 +51,17 @@ En este punto el usuario debe de decidir que acción tomar si es de cargar un ar
 
 
 
-## Opción de Cargar
+## Opción de Guardar
 Al elegir esta opción se va a desplegar una ventana donde vamos a elegir el archivo que deseamos guardar en nuestro servidor ftp.
 
 
 ![GuardarArchivo](https://user-images.githubusercontent.com/28734171/86706776-7c716680-bfd4-11ea-91e3-0a532921a961.PNG)
 
-## Opción de Cargar Automáticamente
+## Opción de Cargar 
+Se va a desplegar una ventana donde va a tener un "combo box" con todos los archivos guardaos en el servidor podemos recuperar  solo los que que queremos eligiendo una opción y dándole clic al botón aceptar.pero ademas si tocamos el botón de "cargar todo" nos va a regresar todo los archivos guardados en el 
+ servidor.la funcionalidad del "botón volver" es regresar al menú anterior por si necesitamos hacer otra operación. 
 
-Tenemos la opción de ingresar a la carpeta creada para el cliente y desde ese lugar almacenar los datos o archivos que se quieren, estos llegaran de forma automática al servidor o bien si quiere recuperar los archivos desde el servidor.
+![Cargar](https://user-images.githubusercontent.com/28734171/86806820-7b712100-c036-11ea-8e64-e9a8c8c76eef.PNG)
 
 
 ## Servidor
