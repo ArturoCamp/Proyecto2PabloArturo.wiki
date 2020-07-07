@@ -44,14 +44,15 @@ En esta ventana vamos agregar la ip del servidor para poder tener coneccion con 
 
 
 ## Menú de Opciones 
-En este punto el usuario debe de decidir que acción tomar si es de cargar un archivo o guardar un archivo.
+En este punto el usuario debe de decidir que acción tomar si es de cargar un archivo o guardar o actualizar, elegida una de estas opciones el sistema indicara cual es la siguiente acción.
 
-![Cargar](https://user-images.githubusercontent.com/28734171/86805554-313b7000-c035-11ea-9be4-6fefd432d615.PNG)
+![CapturaMenu](https://user-images.githubusercontent.com/28734171/86806263-f0902680-c035-11ea-9f77-d262b6868e4c.PNG)
+
 
 
 
 ## Opción de Cargar
-Al elegir esta opción se va a desplegar una ventana donde vamos a elegir el archivo que deseamos guardar en e![Cargar](https://user-
+Al elegir esta opción se va a desplegar una ventana donde vamos a elegir el archivo que deseamos guardar en nuestro servidor ftp.
 
 
 ![GuardarArchivo](https://user-images.githubusercontent.com/28734171/86706776-7c716680-bfd4-11ea-91e3-0a532921a961.PNG)
