@@ -45,11 +45,13 @@ En esta ventana vamos agregar la ip del servidor para poder tener coneccion con 
 
 ## Menú de Opciones 
 En este punto el usuario debe de decidir que acción tomar si es de cargar un archivo o guardar un archivo.
-![Menu](https://user-images.githubusercontent.com/28734171/86692731-4679b580-bfc7-11ea-9b65-752967007701.PNG)
+
+![Cargar](https://user-images.githubusercontent.com/28734171/86805554-313b7000-c035-11ea-9be4-6fefd432d615.PNG)
+
 
 
 ## Opción de Cargar
-Al elegir esta opción se va a desplegar una ventana donde vamos a elegir el archivo que deseamos guardar en el servidor FTP .
+Al elegir esta opción se va a desplegar una ventana donde vamos a elegir el archivo que deseamos guardar en e![Cargar](https://user-
 
 
 ![GuardarArchivo](https://user-images.githubusercontent.com/28734171/86706776-7c716680-bfd4-11ea-91e3-0a532921a961.PNG)
@@ -57,6 +59,7 @@ Al elegir esta opción se va a desplegar una ventana donde vamos a elegir el arc
 ## Opción de Cargar Automáticamente
 
 Tenemos la opción de ingresar a la carpeta creada para el cliente y desde ese lugar almacenar los datos o archivos que se quieren, estos llegaran de forma automática al servidor o bien si quiere recuperar los archivos desde el servidor.
+
 
 ## Servidor
 
